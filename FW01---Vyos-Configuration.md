@@ -1,4 +1,12 @@
 # FW01 - Vyos Configuration
 
-### Note-Title-Goes-Here
+### Configuring Hostname
 (info here)
+
+### Configuring Interfaces
+
+### Configuring Gateway
+
+### Configuring DNS
+
+### Configuring NAT + DNS Forwarding
