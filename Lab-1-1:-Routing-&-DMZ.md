@@ -19,8 +19,21 @@ The completed network configuration should look similar to below:
 * [[FW01 - Vyos Configuration]]
 * [[Log01 - Rsyslog Server/Client Configuration]]
 
-### Note-Title-Goes-Here
-(info here)
+### Configuring a Static Route on RW01
+> Note: A static route is needed on RW01 in order to be able to connect to devices on our DMZ Net
+* In order to configure a new static route on RW01, I first opened a new terminal and ran `nmtui`
+* From here, 
+
+(Screenshot)
+
+### Enabling "yum" Updates on CentOS7 (Post EOL)
+> In order to install/update new packages on our CentOS7, we need to update the system's yum repository lists to point to CentOS Vault as the built-in repo lists are outdated and no-longer work.
+To update your system repository lists, run the following commands below:
+```bash
+# Downloads + Updates your
+wget 
+
+```
 
 ===
 ## Deliverables:
