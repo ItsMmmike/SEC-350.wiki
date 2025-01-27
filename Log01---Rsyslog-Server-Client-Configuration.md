@@ -1,4 +1,12 @@
 # Log01 - Rsyslog Server/Client Configuration
 
-### Note-Title-Goes-Here
+### Configuring Hostname
 (info here)
+
+### Configuring Interfaces
+
+### Configuring Gateway
+
+### Configuring DNS
+
+### Configuring NAT + DNS Forwarding
