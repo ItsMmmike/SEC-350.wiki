@@ -4,7 +4,9 @@
 (info here)
 
 ## Materials:
-(materials-here)
+* RW01 (Xubuntu VM)
+* Web01 (Rocky VM)
+* Log01 (CentOS7 VM)
 
 ## Objective:
 (brief lab details here)
@@ -13,7 +15,7 @@
 ===
 ## Working Notes/Documentation:
 
-### Note-Title-Goes-Here
+### Configuring Standardized Time Logs on Xubuntu (RW01)
 (info here)
 
 ===
