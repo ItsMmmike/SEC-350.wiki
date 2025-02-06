@@ -1,14 +1,18 @@
 # Syslog Organization on Log01
 
 ## Purpose:
-(info here)
+In this lab, we learn how to configure and implement additional infrastructure (such as Mgmt01 and LAN Subnet) as well as security controls on our Log01 server onto our student enterprise network environments to better monitor and organize syslog information.
 
 ## Materials:
-(materials-here)
+* Mgmt01 (Xubuntu VM)
+* FW01 (Vyos VM)
+* Web01 (Rocky VM)
+* Log01 (Centos7 VM)
 
 ## Objective:
-(brief lab details here)
-(Screenshot)
+The completed network diagram should look similar to below:
+
+![image](https://github.com/user-attachments/assets/9aa4aa87-f7ca-42ad-a05e-fd5c8d1b83f8)
 
 ===
 ## Working Notes/Documentation:
