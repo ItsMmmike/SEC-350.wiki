@@ -1,6 +1,5 @@
 # FW01 - Vyos LAN Configuration
 
-===
 ## Working Notes/Documentation:
 
 ### Configuring LAN NAT + DNS Forwarding
