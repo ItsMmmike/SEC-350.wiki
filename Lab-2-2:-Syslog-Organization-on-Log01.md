@@ -18,7 +18,7 @@ The completed network diagram should look similar to below:
 ## Working Notes/Documentation:
 * [[FW01 - Vyos LAN Configuration]]
 * [[Mgmt01 - SSH Keybased Authentication]]
-* [[Log01 - Additional Rsyslog Configuation]]
+* [[Log01 - Additional Rsyslog Configuration]]
 
 
 ### Note-Title-Goes-Here
