@@ -3,7 +3,7 @@
 ## Working Notes/Documentation:
 
 ### Configuring SSH Keybased Authentication 
-For Lab 2.2, I used Keybased SSH Authentication on Mgmt01 in order to connect to Log01. To configure this, refer to the commands below:
+For Lab 2.2, I used Keybased SSH Authentication on Mgmt01 in order to connect to Log01. To configure this, I used the following commands below:
 ```bash
 # Navigate to User's SSH Directory
 cd ~/.ssh
