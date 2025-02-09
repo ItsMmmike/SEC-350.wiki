@@ -17,6 +17,9 @@ ssh-copy-id <username@hostname-or-ip-here>
 ```
 After configuring the following commands below, you should now be able to use you new SSH Key to Authenticate to your specified remote host system.
 
-(Screenshot Here) 
+![image](https://github.com/user-attachments/assets/546b4f51-cd6b-4823-be6e-fef90a3091e9)
 
+==\
+**Useful Resource:**
+* https://www.digitalocean.com/community/tutorials/how-to-configure-ssh-key-based-authentication-on-a-linux-server
 
