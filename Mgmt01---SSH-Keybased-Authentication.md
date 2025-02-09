@@ -1,6 +1,5 @@
 # Mgmt01 - SSH Keybased Authentication
 
-===
 ## Working Notes/Documentation:
 
 ### Configuring SSH Keybased Authentication 
