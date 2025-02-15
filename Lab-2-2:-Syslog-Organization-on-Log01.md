@@ -20,9 +20,5 @@ The completed network diagram should look similar to below:
 * [[Mgmt01 - SSH Keybased Authentication]]
 * [[Log01 - Additional Rsyslog Configuration]]
 
-
-### Note-Title-Goes-Here
-(info here)
-
 ===
 ## Deliverables:
