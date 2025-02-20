@@ -6,5 +6,7 @@ In this course we learn how to examine network-based threats whether originating
 ### Table of Contents:
 * [[Week 1]]
 * [[Week 2]]
+* [[Week 3]]
+* [[Week 4]]
 ***
 * [[Templates]]
