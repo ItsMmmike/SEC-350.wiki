@@ -12,8 +12,9 @@
 * Jump/"Wazuh" (Ubuntu Server VM)
 
 ## Objective:
-(brief lab details here)
-(Screenshot)
+The completed network diagram should look similar to below:
+
+(Screenshot-goes-here)
 
 ===
 ## Working Notes/Documentation:
