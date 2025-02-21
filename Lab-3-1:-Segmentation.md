@@ -14,7 +14,7 @@
 ## Objective:
 The completed network diagram should look similar to below:
 
-![image](https://github.com/user-attachments/assets/4a147b65-156c-4b34-8a04-4a384166c83b)
+![image](https://github.com/user-attachments/assets/aaab0b19-cc8e-4e28-b6b8-ad76c4471765)
 
 ===
 ## Working Notes/Documentation:
