@@ -76,10 +76,15 @@ save
 On FW01, run the following commands:
 ```bash
 # RIP Routing Configuration on FW01
+configure
 set protocols rip interface eth2
 
 # Share routes to DMZ Net
 set protocols rip network 172.16.50.0/29
+
+# Save Config
+commit
+save
 ```
 
 On FW-Mgmt, run the following commands:
@@ -89,4 +94,8 @@ set protocols rip interface eth0
 
 # Share routes to Mgmt Net
 set protocols rip network 172.16.200.0/28
+
+# Save Config
+commit
+save
 ```
