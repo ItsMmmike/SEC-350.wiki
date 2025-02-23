@@ -1,4 +1,4 @@
-# Jump - Wazuh Server Configuration
+# Jump - Wazuh Server Configuration Pt.1 (Initial Setup)
 
 ## Working Notes/Documentation:
 
