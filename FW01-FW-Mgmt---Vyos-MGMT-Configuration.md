@@ -13,10 +13,6 @@ set nat source rule 12 source address 172.16.200.0/28
 set nat source rule 12 translation address masquerade
 commit 
 save
-
-(check to see if dns forward is needed here)
-maybe just add an "allow-from" here?
-
 ```
 
 ### FW-Mgmt Basic Configuration
@@ -61,10 +57,10 @@ commit
 save
 ```
 
-Configure NAT + DNS Forwarding:
+Configure DNS Forwarding:
+> Note: NAT Configuration is not needed on FW-Mgmt as the Mgmt NAT will be configured through FW01
+
 ```bash
-
-
 # Configures DNS Forwarding on FW01 (allows DNS requests to be forwarded from DMZ interface)
 configure
 set service dns forwarding listen-address 172.16.200.2
@@ -74,5 +70,23 @@ commit
 save
 ```
 
-
 ### Configuring RIP Routing from FW-Mgmt to FW01
+> In order to allow network connectivity between the two Firewall/Routers (FW01 + FW-Mgmt), we will be using RIP to share information on each router's connected networks.
+
+On FW01, run the following commands:
+```bash
+# RIP Routing Configuration on FW01
+set protocols rip interface eth2
+
+# Share routes to DMZ Net
+set protocols rip network 172.16.50.0/29
+```
+
+On FW-Mgmt, run the following commands:
+```bash
+# RIP Routing Configuration on FW-Mgmt
+set protocols rip interface eth0
+
+# Share routes to Mgmt Net
+set protocols rip network 172.16.200.0/28
+```
