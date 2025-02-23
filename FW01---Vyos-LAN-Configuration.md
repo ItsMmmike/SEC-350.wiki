@@ -26,5 +26,5 @@ save
 
 * From here, devices on the LAN Network should now be able to resolve external DNS and ping the internet:
 
-(Screenshot)
+![image](https://github.com/user-attachments/assets/3360d48c-0978-4ac0-85a1-2ddea358c666)
 > Screenshot of Mgmt01 successfully pinging "google.com" while on the LAN Network
