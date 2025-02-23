@@ -21,7 +21,6 @@ The completed network diagram should look similar to below:
 
 * [[FW01/FW-Mgmt - Vyos MGMT Configuration]]
 * [[Jump - Wazuh Server Configuration]]
-* 
 
 ### WKS01 Configuration
 > 1.) System is connected to the LAN Network in vCenter
