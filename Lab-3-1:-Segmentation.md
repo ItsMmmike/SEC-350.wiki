@@ -1,7 +1,7 @@
 # Segmentation
 
 ## Purpose:
-* In this lab, we learn how to implement network segmentation onto our Student Enterprise Environment through the use of a new Vyos FW-Mgmt VM which will server as an internal network firewall to separate our LAN and Mgmt networks.
+* In this lab, we learn how to implement network segmentation onto our Student Enterprise Environment through the use of a new Vyos FW-Mgmt VM which will serve as an internal network firewall to separate our LAN and Mgmt networks.
 * Additionally, we will be setting up a new Wazuh SIEM server onto our "Jump" VM which will server as a replacement for Log01 (which will be decommissioned)
 
 ## Materials:
