@@ -14,6 +14,23 @@
 >
 > 4.) Created/Added named sudo priv user
 
+### Adding A New Priv User on Ubuntu
+```bash
+# Creates new user
+sudo adduser <name>
+
+# Adds new user to "sudo" group
+sudo usermod -aG sudo <name>
+
+```
+
+### Changing System Hostname (linux)
+```bash
+# Changes current system hostname
+sudo hostnamectl set-hostname <new-hostname-here>
+
+```
+
 ### Configure System IP Using Netplan (Linux)
 > In order to set up the system IP on a Linux system (ex. Ubuntu Server), a Netplan configuration may be used.
 
@@ -33,6 +50,7 @@ network:
       routes:
         - t0: default
           via: 172.16.200.2
+
 ```
 
 ![image](https://github.com/user-attachments/assets/984dff39-303a-4287-8d88-a337fd387165)
