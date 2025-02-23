@@ -120,6 +120,7 @@ show configuration commands | grep -v "syslog global\|ntp\|login\|console\|confi
 
 FW01 Config Output:
 ```bash
+# FW01 Vyos Configurations
 set interfaces ethernet eth0 address '10.0.17.160/24'
 set interfaces ethernet eth0 description 'SEC350-WAN'
 set interfaces ethernet eth1 address '172.16.50.2/29'
@@ -155,6 +156,7 @@ set system name-server '10.0.17.2'
 
 FW-Mgmt Config Output:
 ```bash
+# FW-Mgmt Vyos Configurations
 set interfaces ethernet eth0 address '172.16.150.3/24'
 set interfaces ethernet eth0 description 'SEC350-LAN'
 set interfaces ethernet eth1 address '172.16.200.2/28'
