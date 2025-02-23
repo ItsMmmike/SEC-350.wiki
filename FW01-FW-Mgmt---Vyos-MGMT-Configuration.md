@@ -9,7 +9,7 @@
 configure
 set nat source rule 12 description "NAT FROM MGMT to WAN"
 set nat source rule 12 outbound-interface eth0
-set nat source rule 12 source address 172.16.200.0/24
+set nat source rule 12 source address 172.16.200.0/28
 set nat source rule 12 translation address masquerade
 commit 
 save
