@@ -24,29 +24,29 @@ The completed network diagram should look similar to below:
 * 
 
 ### WKS01 Configuration
-1.) System is connected to the LAN Network in vCenter
-
-2.) IP Config Setup:
-* IP: [172.16.150.50/24]
-* GW: [172.16.150.2]
-* DNS [172.16.150.2]
-
-3.) Hostname: "WKS01-Michael"
-
-4.) Created/Added named user to Local Admin
+> 1.) System is connected to the LAN Network in vCenter
+>
+> 2.) IP Config Setup:
+> * IP: [172.16.150.50/24]
+> * GW: [172.16.150.2]
+> * DNS [172.16.150.2]
+>
+> 3.) Hostname: "WKS01-Michael"
+>
+> 4.) Created/Added named user to Local Admin
 
 
 ### Mgmt02 Configuration
-1.) System is connected to the MGMT Network in vCenter
-
-2.) IP Config Setup:
-* IP: [172.16.200.11/28]
-* GW: [172.16.200.2]
-* DNS [172.16.200.2]
-
-3.) Hostname: "Mgmt02-Michael"
-
-4.) Created/Added named user to Local Admin
+> 1.) System is connected to the MGMT Network in vCenter
+>
+> 2.) IP Config Setup:
+> * IP: [172.16.200.11/28]
+> * GW: [172.16.200.2]
+> * DNS [172.16.200.2]
+>
+> 3.) Hostname: "Mgmt02-Michael"
+>
+> 4.) Created/Added named user to Local Admin
 
 ===
 ## Deliverables:
