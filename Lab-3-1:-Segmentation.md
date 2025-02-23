@@ -20,7 +20,7 @@ The completed network diagram should look similar to below:
 ## Working Notes/Documentation:
 
 * [[FW01/FW-Mgmt - Vyos MGMT Configuration]]
-* 
+* [[Jump - Wazuh Server Configuration]]
 * 
 
 ### WKS01 Configuration
