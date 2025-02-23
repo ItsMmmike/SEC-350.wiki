@@ -109,4 +109,64 @@ The completed FW-Mgmt Config should look similar to below:
 
 ![image](https://github.com/user-attachments/assets/11ec3dff-7235-49ed-8e70-66239d91b85d)
 
+### Retrieving Vyos Firewall/Router Configs from FW01 + FW-Mgmt
+> From here, it is recommended to back up your Vyos Configurations if needed for future use (i.e. Network Environment Reset due to Assessment)
 
+To do this, you can run the following command on each of our Vyos Routers to retrieve their configs:
+```bash
+show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
+
+```
+
+FW01 Config Output:
+```bash
+set interfaces ethernet eth0 address '10.0.17.160/24'
+set interfaces ethernet eth0 description 'SEC350-WAN'
+set interfaces ethernet eth1 address '172.16.50.2/29'
+set interfaces ethernet eth1 description 'SEC350-DMZ'
+set interfaces ethernet eth2 address '172.16.150.2/24'
+set interfaces ethernet eth2 description 'SEC350-LAN'
+set nat source rule 10 description 'NAT FROM DMZ to WAN'
+set nat source rule 10 outbound-interface 'eth0'
+set nat source rule 10 source address '172.16.50.0/29'
+set nat source rule 10 translation address 'masquerade'
+set nat source rule 11 description 'NAT FROM LAN to WAN'
+set nat source rule 11 outbound-interface 'eth0'
+set nat source rule 11 source address '172.16.150.0/24'
+set nat source rule 11 translation address 'masquerade'
+set nat source rule 12 description 'NAT FROM MGMT to WAN'
+set nat source rule 12 outbound-interface 'eth0'
+set nat source rule 12 source address '172.16.200.0/28'
+set nat source rule 12 translation address 'masquerade'
+set protocols rip interface eth2
+set protocols rip network '172.16.50.0/29'
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set service dns forwarding allow-from '172.16.50.0/29'
+set service dns forwarding allow-from '172.16.150.0/24'
+set service dns forwarding listen-address '172.16.50.2'
+set service dns forwarding listen-address '172.16.150.2'
+set service dns forwarding system
+set service ssh listen-address '0.0.0.0'
+set system host-name 'fw01-michael'
+set system name-server '10.0.17.2'
+
+```
+
+
+FW-Mgmt Config Output:
+```bash
+set interfaces ethernet eth0 address '172.16.150.3/24'
+set interfaces ethernet eth0 description 'SEC350-LAN'
+set interfaces ethernet eth1 address '172.16.200.2/28'
+set interfaces ethernet eth1 description 'SEC350-MGMT'
+set protocols rip interface eth0
+set protocols rip network '172.16.200.0/28'
+set protocols static route 0.0.0.0/0 next-hop 172.16.150.2
+set service dns forwarding allow-from '172.16.200.0/28'
+set service dns forwarding listen-address '172.16.200.2'
+set service dns forwarding system
+set service ssh listen-address '0.0.0.0'
+set system host-name 'fw-mgmt-michael'
+set system name-server '172.16.150.2'
+
+```
