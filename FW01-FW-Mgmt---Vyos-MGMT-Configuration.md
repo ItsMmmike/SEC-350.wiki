@@ -87,6 +87,11 @@ commit
 save
 ```
 
+The completed FW01 Config should look similar to below:
+
+![image](https://github.com/user-attachments/assets/13fd14ad-867a-436e-8865-c13112fbcb7a)
+
+
 On FW-Mgmt, run the following commands:
 ```bash
 # RIP Routing Configuration on FW-Mgmt
@@ -99,3 +104,9 @@ set protocols rip network 172.16.200.0/28
 commit
 save
 ```
+
+The completed FW-Mgmt Config should look similar to below:
+
+![image](https://github.com/user-attachments/assets/11ec3dff-7235-49ed-8e70-66239d91b85d)
+
+
