@@ -116,19 +116,38 @@ From here, the following commands will need to be run on the target system in or
 # Install Wazuh Agent onto system
 curl -o wazuh-agent-4.7.5-1.rpm https://packages.wazuh.com/4.x/yum/wazuh-agent-4.7.5-1.x86_64.rpm && sudo WAZUN_MANAGER='172.16.200.10' WAZUH_AGENT_GROUP='Linux' rpm -ihv wazuh-agent-4.7.5-1.x86_64.rpm
 
-# Adding necessary firewall rules to allow Wazuh Agent communications + enrollment
-sudo firewall-cmd --add-port=1514/tcp --permanent
-sudo firewall-cmd --add-port=1515/tcp --permanent
-sudo firewall-cmd --reload
-
 # Start/Enable Wazuh Agent
 sudo systemctl daemon-reload
 sudo systemctl enable wazuh-agent
 sudo systemctl start wazuh-agent
 ```
 
+> [!Warning]  
+> It is recommended to run the Wazuh Agent installer as an Admin User (!= Root User) as this can possibly lead to issues w/ logs properly appearing in the Wazuh Dashboard.
 
-(Screenshot of new agent appearing under the Wazuh Dashboard)
+<!-- Check to see if tcp/udp port 514 is required to be open + if rsyslog timestamps need to be commented out for sshd logs to be retrieved by wazuh --->
+
+![image](https://github.com/user-attachments/assets/70b4d4e0-aa0b-4c1d-be05-534eca428041)
+
+> Screenshot of the new agent appearing under the Wazuh Dashboard
 
 ===
 ## Deliverables:
+
+### Deliverable 1:
+
+![image](https://github.com/user-attachments/assets/331cf7e9-cd91-4ae4-bfd1-a65361b13e2d)
+
+> Figure 1: Screenshot of me successfully browsing to my Wazuh Server Dashboard using my Mgmt01 VM.
+
+### Deliverable 2:
+
+![image](https://github.com/user-attachments/assets/041c34f1-8af2-4076-9d69-b343c608ba5c)
+
+> Figure 2: Screenshot of my Wazuh Dashboard showing a successfully registered Wazuh agent for my “web01-michael” VM.
+
+### Deliverable 3:
+
+![image](https://github.com/user-attachments/assets/0f0ba9d0-2794-4813-810f-5b2dac484d98)
+
+> Figure 3: Screenshot of me viewing the Security Events for my “web01-michael” Wazuh Agent, showing a successful log capture for a ssh login using an invalid user.
