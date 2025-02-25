@@ -68,7 +68,7 @@ sudo docker-compose logs <wazuh.service-name-here>
 
 
 ### Alternate Install (Auto-Installation Script Method)
-```
+```bash 
 # Installs Wazuh Server v4.7.5 via bash shell script + Ignores hardware reqs
 sudo curl -sO https://packages.wazuh.com/4.7/wazuh-install.sh && sudo bash ./wazuh-install.sh -a -i -o
 
