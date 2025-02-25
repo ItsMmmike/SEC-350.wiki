@@ -67,6 +67,13 @@ sudo docker-compose logs <wazuh.service-name-here>
 * [Wazuh Docker Install Documentation](https://documentation.wazuh.com/4.7/deployment-options/docker/wazuh-container.html)
 
 
+### Alternate Install (Auto-Installation Script Method)
+```
+# Installs Wazuh Server v4.7.5 via bash shell script + Ignores hardware reqs
+sudo curl -sO https://packages.wazuh.com/4.7/wazuh-install.sh && sudo bash ./wazuh-install.sh -a -i
+
+```
+
 ### Verify Wazuh Service Functionality
 > Note: It may take a minute or two for the Wazuh Dashboard to fully boot up
 Once we've installed our Wazuh Server on the Jump VM, we can verify its functionality by browsing to the Jump VM's IP at `https://<jump-vm-IP-goes-here>`
