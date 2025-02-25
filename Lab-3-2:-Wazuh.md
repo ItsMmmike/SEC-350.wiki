@@ -1,7 +1,7 @@
 # Wazuh
 
 ## Purpose:
-* In this lab, we configure a new Wazuh SIEM (Security Information Event Monitor) Server onto our Jump VM which will be used to replace the decommissioned Log01 Server in monitoring security event on the network.
+* In this lab, we configure a new Wazuh SIEM (Security Information Event Monitor) Server onto our Jump VM which will be used to replace the decommissioned Log01 Server in monitoring security events on the network.
 
 ## Materials:
 * Jump/"Wazuh" (Ubuntu Server VM)
