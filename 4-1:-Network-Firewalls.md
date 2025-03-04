@@ -160,6 +160,35 @@ save
 
 ```
 
+### Configure Additional Firewall rules to allow LAN Traffic to DMZ (FW01)
+
+```bash
+configure
+
+# Firewall Rules to allow LAN HTTP Traffic to Web01
+set firewall name LAN-to-DMZ rule 10 description "Allow LAN HTTP to Web01"
+set firewall name LAN-to-DMZ rule 10 action accept
+set firewall name LAN-to-DMZ rule 10 destination address 172.16.50.3
+set firewall name LAN-to-DMZ rule 10 destination port 80
+set firewall name LAN-to-DMZ rule 10 protocol tcp
+
+# Firewall Rules to allow LAN SSH Traffic from Mgmt01 to DMZ
+set firewall name LAN-to-DMZ rule 11 description "Allow LAN to DMZ SSH from Mgmt01"
+set firewall name LAN-to-DMZ rule 11 action accept
+set firewall name LAN-to-DMZ rule 11 source address 172.16.150.10
+set firewall name LAN-to-DMZ rule 11 destination port 22 ???
+set firewall name LAN-to-DMZ rule 11 protocol tcp
+
+# Firewall Rule to allow Outbound Established traffic on DMZ to return to LAN
+set firewall name DMZ-to-LAN rule 1 description "Allow Outbound Established traffic to LAN"
+set firewall name DMZ-to-LAN rule 1 action accept
+Set firewall name DMZ-to-LAN rule 1 state established enable
+
+# Save Config
+commit
+save
+
+```
 
 
 ===
