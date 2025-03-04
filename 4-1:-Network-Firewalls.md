@@ -52,6 +52,87 @@ save
 
 ```
 
+### Adding Firewall Rule to allow HTTP Inbound (FW01)
+> In order to allow http traffic to travel from the WAN to DMZ network, we would need to configure a new firewall rule to allow this traffic to travel through our network.
+
+```bash
+# Add/Create firewall rule to allow HTTP inbound from WAN to DMZ
+configure
+set firewall name WAN-to-DMZ rule 10 description "Allow HTTP from WAN to DMZ"
+set firewall name WAN-to-DMZ rule 10 action accept
+set firewall name WAN-to-DMZ rule 10 destination address 172.16.50.3
+set firewall name WAN-to-DMZ rule 10 destination port 80
+set firewall name WAN-to-DMZ rule 10 protocol tcp
+
+# Save Config
+commit
+save
+
+### Adding Firewall Rule to allow Established Outbound traffic
+> Rule needed to allow enabled connections to be able to send traffic back outside the network, needed for services such as HTTP to work properly.
+
+```bash
+# Add/Create firewall rule to allow Outbound Established traffic (DMZ to WAN)
+configure
+set firewall name DMZ-to-WAN rule 1 action accept
+set firewall name DMZ-to-WAN rule 1 state established enable
+
+# Save Config
+commit
+save
+
+```
+
+### Configuring DMZ to LAN Firewalls
+
+```bash
+# Create firewall rules for DMZ + LAN traffic w/ default drop and logging enabled
+configure
+set firewall name LAN-to-DMZ default-action drop
+set firewall name LAN-to-DMZ enable-default-log 
+set firewall name DMZ-to-LAN default-action drop
+set firewall name DMZ-to-LAN enable-default-log
+
+# Assign Firewalls to Zones
+set zone-policy zone LAN from DMZ firewall name DMZ-to-LAN 
+set zone-policy zone DMZ from LAN firewall name LAN-to-DMZ 
+
+# Save Config
+commit
+save
+
+```
+
+### Allow Wazuh agent network traffic through DMZ-to-LAN firewall
+
+```bash
+configure
+set firewall name DMZ-to-LAN rule 10 description "wazuh agent communications with wazuh server"
+set firewall name DMZ-to-LAN rule 10 action accept
+set firewall name DMZ-to-LAN rule 10 destination address 172.16.200.10
+set firewall name DMZ-to-LAN rule 10 destination port 1514,1515
+set firewall name DMZ-to-LAN rule 10 protocol tcp
+
+# Save Config
+commit
+save
+
+```
+
+### Allow established Wazuh agent Connection Outbound Traffic
+
+```bash
+# Add/Create firewall rule to allow Outbound Established traffic (DMZ to LAN)
+configure
+set firewall name LAN-to-DMZ rule 1 action accept
+set firewall name LAN-to-DMZ rule 1 state established enable
+
+# Save Config
+commit
+save
+
+```
+
 
 ===
 ## Deliverables:
