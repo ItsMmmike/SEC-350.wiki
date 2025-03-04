@@ -7,10 +7,6 @@
 * FW01 (Vyos VM)
 * FW-Mgmt (Vyos VM)
 
-## Objective:
-(brief lab details here)
-(Screenshot)
-
 ===
 ## Working Notes/Documentation:
 
@@ -67,6 +63,8 @@ set firewall name WAN-to-DMZ rule 10 protocol tcp
 # Save Config
 commit
 save
+
+```
 
 ### Adding Firewall Rule to allow Established Outbound traffic
 > Rule needed to allow enabled connections to be able to send traffic back outside the network, needed for services such as HTTP to work properly.
