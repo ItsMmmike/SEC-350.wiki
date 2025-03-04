@@ -163,6 +163,7 @@ save
 ### Configure Additional Firewall rules to allow LAN Traffic to DMZ (FW01)
 
 ```bash
+# Enter Vyos Config Mode
 configure
 
 # Firewall Rules to allow LAN HTTP Traffic to Web01
