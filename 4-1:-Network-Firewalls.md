@@ -106,6 +106,7 @@ save
 ### Allow Wazuh agent network traffic through DMZ-to-LAN firewall
 
 ```bash
+# Create Firewall rule to allow Wazuh agent network traffic from DMZ to LAN
 configure
 set firewall name DMZ-to-LAN rule 10 description "wazuh agent communications with wazuh server"
 set firewall name DMZ-to-LAN rule 10 action accept
@@ -132,6 +133,35 @@ commit
 save
 
 ```
+
+### Allow LAN users to connect to WAN
+
+```bash
+# Configure default drop and logging for LAN to WAN firewall
+set firewall name LAN-to-WAN default-action drop
+set firewall name LAN-to-WAN enable-default-log 
+
+# Configure LAN to WAN firewall rule to allow all outbound traffic
+set firewall name LAN-to-WAN rule 1 action accept
+
+# Configure default drop and logging for WAN to LAN firewall
+set firewall name WAN-to-LAN default-action drop
+set firewall name WAN-to-LAN enable-default-log 
+
+# Allow established connections to travel back from WAN to LAN
+set firewall name WAN-to-LAN rule 1 action accept
+set firewall name WAN-to-LAN rule 1 state established enable
+
+# Assign Firewalls to Zones
+set zone-policy zone WAN from LAN firewall name LAN-to-WAN 
+set zone-policy zone LAN from WAN firewall name WAN-to-LAN 
+
+# Save Config
+commit
+save
+
+```
+
 
 
 ===
