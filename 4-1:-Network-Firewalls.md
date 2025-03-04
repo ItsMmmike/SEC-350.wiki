@@ -122,7 +122,7 @@ save
 ### Allow established Wazuh agent Connection Outbound Traffic
 
 ```bash
-# Add/Create firewall rule to allow Outbound Established traffic (DMZ to LAN)
+# Add/Create firewall rule to allow Outbound Established traffic (LAN to DMZ)
 configure
 set firewall name LAN-to-DMZ rule 1 action accept
 set firewall name LAN-to-DMZ rule 1 state established enable
