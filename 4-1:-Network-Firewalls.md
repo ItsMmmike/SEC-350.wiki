@@ -191,6 +191,38 @@ save
 
 ```
 
+### FW-Mgmt Config
+
+```bash
+# Enter Vyos Config Mode
+configure
+
+# Configuring Firewall Zones to FW-Mgmt Interfaces
+configure
+set zone-policy zone LAN interface eth0
+set zone-policy zone MGMT interface eth1
+
+# Assign Firewalls to Zones
+set zone-policy zone LAN from MGMT firewall name MGMT-to-LAN
+set zone-policy zone MGMT from LAN firewall name LAN-to-MGMT
+
+# Default Drop and Logging for MGMT to LAN
+set firewall name MGMT-to-LAN default-action drop
+set firewall name MGMT-to-LAN enable-default-log 
+
+# Default Drop and Logging for LAN to MGMT
+set firewall name LAN-to-MGMT default-action drop
+set firewall name LAN-to-MGMT enable-default-log 
+
+# Allow established connections to travel back from MGMT to LAN
+set firewall name MGMT-to-LAN rule 1 action accept
+set firewall name MGMT-to-LAN rule 1 state established enable
+
+# Allow established connections to travel back from LAN to MGMT
+set firewall name LAN-to-MGMT rule 1 action accept
+set firewall name LAN-to-MGMT rule 1 state established enable
+
+```
 
 ===
 ## Deliverables:
