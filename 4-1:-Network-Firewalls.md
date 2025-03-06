@@ -214,6 +214,8 @@ set firewall name MGMT-to-LAN enable-default-log
 set firewall name LAN-to-MGMT default-action drop
 set firewall name LAN-to-MGMT enable-default-log 
 
+### == Firewall Rules ==
+
 # Allow established connections to travel back from MGMT to LAN
 set firewall name MGMT-to-LAN rule 1 action accept
 set firewall name MGMT-to-LAN rule 1 state established enable
@@ -221,6 +223,34 @@ set firewall name MGMT-to-LAN rule 1 state established enable
 # Allow established connections to travel back from LAN to MGMT
 set firewall name LAN-to-MGMT rule 1 action accept
 set firewall name LAN-to-MGMT rule 1 state established enable
+
+# Create Firewall rule to allow Wazuh agent network traffic from LAN to MGMT
+configure
+set firewall name LAN-to-MGMT rule 10 description "wazuh agent communications with wazuh server"
+set firewall name LAN-to-MGMT rule 10 action accept
+set firewall name LAN-to-MGMT rule 10 destination address 172.16.200.10
+set firewall name LAN-to-MGMT rule 10 destination port 1514,1515
+set firewall name LAN-to-MGMT rule 10 protocol tcp
+
+# Create Firewall rule to allow SSH Mgmt01 network traffic to Wazuh Server from LAN to MGMT
+configure
+set firewall name LAN-to-MGMT rule 11 description "Allow Mgmt01 SSH to Wazuh Server"
+set firewall name LAN-to-MGMT rule 11 action accept
+set firewall name LAN-to-MGMT rule 11 source 172.16.150.10
+set firewall name LAN-to-MGMT rule 11 destination address 172.16.200.10
+set firewall name LAN-to-MGMT rule 11 destination port 22
+set firewall name LAN-to-MGMT rule 11 protocol tcp
+
+# Create Firewall rule to allow HTTPS Mgmt01 network traffic to Wazuh Server from LAN to MGMT
+configure
+set firewall name LAN-to-MGMT rule 12 description "Allow Mgmt01 HTTPS to Wazuh Server"
+set firewall name LAN-to-MGMT rule 12 action accept
+set firewall name LAN-to-MGMT rule 12 source 172.16.150.10
+set firewall name LAN-to-MGMT rule 12 destination address 172.16.200.10
+set firewall name LAN-to-MGMT rule 12 destination port 443
+set firewall name LAN-to-MGMT rule 12 protocol tcp
+
+# Create Firewall rule to allow MGMT devices to initiate any connection to
 
 ```
 
