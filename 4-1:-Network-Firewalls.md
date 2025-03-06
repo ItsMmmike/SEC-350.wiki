@@ -216,10 +216,6 @@ set firewall name LAN-to-MGMT enable-default-log
 
 ### == Firewall Rules ==
 
-# Allow established connections to travel back from MGMT to LAN
-set firewall name MGMT-to-LAN rule 1 action accept
-set firewall name MGMT-to-LAN rule 1 state established enable
-
 # Allow established connections to travel back from LAN to MGMT
 set firewall name LAN-to-MGMT rule 1 action accept
 set firewall name LAN-to-MGMT rule 1 state established enable
@@ -250,7 +246,19 @@ set firewall name LAN-to-MGMT rule 12 destination address 172.16.200.10
 set firewall name LAN-to-MGMT rule 12 destination port 443
 set firewall name LAN-to-MGMT rule 12 protocol tcp
 
-# Create Firewall rule to allow MGMT devices to initiate any connection to
+# Allow established connections to travel back from MGMT to LAN
+set firewall name MGMT-to-LAN rule 1 action accept
+set firewall name MGMT-to-LAN rule 1 state established enable
+
+# Create Firewall rule to allow MGMT devices to initiate any connection to LAN
+set firewall name MGMT-to-LAN rule 10 description "Allow all MGMT to DMZ traffic"
+set firewall name MGMT-to-LAN rule 10 action accept
+set firewall name MGMT-to-LAN rule 10 destination address 172.16.150.0/24
+
+# Create Firewall rule to allow MGMT devices to initiate any connection to DMZ
+set firewall name MGMT-to-LAN rule 11 description "Allow all MGMT to DMZ traffic"
+set firewall name MGMT-to-LAN rule 11 action accept
+set firewall name MGMT-to-LAN rule 11 destination address 172.16.50.0/24
 
 ```
 
