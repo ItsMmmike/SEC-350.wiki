@@ -264,3 +264,67 @@ set firewall name MGMT-to-LAN rule 11 destination address 172.16.50.0/24
 
 ===
 ## Deliverables:
+
+### Deliverable 1:
+![image](https://github.com/user-attachments/assets/2491b717-d375-4a76-a3b4-588bfaa6af7a)
+
+Figure 1: Screenshot of me viewing a [WAN-TO-DMZ-default-D] log entry on my FW01.
+
+### Deliverable 2:
+![image](https://github.com/user-attachments/assets/32994005-f0d1-4adc-8842-15b4ffa227d2)
+
+Figure 2: Screenshot of a failed wget connection to my Web01 server from RW01 followed by a successful http connection to Web01 via web browser.
+
+### Deliverable 3:
+![image](https://github.com/user-attachments/assets/94b8867b-7bf4-4943-8d3a-cd74c4ccb273)
+
+Figure 3: Screenshot of the logs on FW01 showing a drop message from Web01 to the Wazuh Server on Port TCP 1514.
+
+### Deliverable 4:
+![image](https://github.com/user-attachments/assets/22b550f2-a537-4cfe-b76a-1b4cb46ff1b1)
+
+Figure 4: Screenshot of my new LAN-to-DMZ rule 1 allowing established connection back through my LAN-to-DMZ firewall.
+
+### Deliverable 5:
+![image](https://github.com/user-attachments/assets/6b3f04fb-c4f5-4ab9-a78d-52f2c5bc2067)
+
+Figure 5: Screenshot showing a successful LAN-to-WAN browsing session from Wks01 to “champlain.edu”.
+
+### Deliverable 6:
+![image](https://github.com/user-attachments/assets/c04b0612-88f2-4ee3-9ab9-3b18d1b6ee2b)
+
+Figure 6: Screenshot showing a successful web session between Wks01 and Web01 (172.16.50.3).
+
+### Deliverable 7:
+![image](https://github.com/user-attachments/assets/9d1ac781-98da-4662-acd9-a68ce4afdd41)
+
+![image](https://github.com/user-attachments/assets/97dc855b-673a-4a3c-948e-37eb15718e7f)
+
+Figures 7.1 + 7.2: Screenshots showing the Wazuh Server successfully receiving logs for a ssh fail-login event on Web01 for the “testwazuhafterfirewall” user. This shows that the Wazuh Agent on Web01 can still reach the server after FW01 was configured.
+
+### Deliverable 8:
+![image](https://github.com/user-attachments/assets/1a9ff08c-9eb1-4594-9f03-e913a928d394)
+
+Figure 8: Screenshot of me on Mgmt02 following my FW-Mgmt configuration, showing a successful “wget” of the Web01 webpage, pings to Mgmt01 (172.16.150.10), as well as an unsuccessful ping to “champlain.edu” due to the new firewall rules.
+
+### Deliverable 9:
+![image](https://github.com/user-attachments/assets/378595a8-4e22-469f-a8b4-433cd38c6667)
+
+Figure 9: Screenshot of the output of the “show zone” command on FW-Mgmt.
+
+### Deliverable 10:
+![image](https://github.com/user-attachments/assets/13faf0d2-a069-4d4b-ac31-d61d6c08214c)
+
+Figure 10: Screenshot of the output for the “show firewall name LAN-to-MGMT” command on FW-Mgmt.
+
+### Deliverable 11:
+![image](https://github.com/user-attachments/assets/4a7735b9-1029-4468-a13b-400da85c3efb)
+
+Figure 11: Screenshot of the output for the “show firewall name MGMT-to-LAN” command on FW-Mgmt.
+
+### Deliverable 12:
+![image](https://github.com/user-attachments/assets/f115b516-016c-451b-bb77-f8484280d3f7)
+
+![image](https://github.com/user-attachments/assets/a1ac39f4-bc13-438e-a7c6-c1a9660dbc9d)
+
+Figures 12.1 + 12.2: Screenshots of an unsuccessful ssh login from Mgmt01 to Web01 using the “fw-mgmt-test” user as well as the Wazuh Server successfully logging the security event.
