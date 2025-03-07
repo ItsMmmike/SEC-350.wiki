@@ -232,7 +232,7 @@ set firewall name LAN-to-MGMT rule 10 protocol tcp
 configure
 set firewall name LAN-to-MGMT rule 11 description "Allow Mgmt01 SSH to Wazuh Server"
 set firewall name LAN-to-MGMT rule 11 action accept
-set firewall name LAN-to-MGMT rule 11 source 172.16.150.10
+set firewall name LAN-to-MGMT rule 11 source address 172.16.150.10
 set firewall name LAN-to-MGMT rule 11 destination address 172.16.200.10
 set firewall name LAN-to-MGMT rule 11 destination port 22
 set firewall name LAN-to-MGMT rule 11 protocol tcp
@@ -241,7 +241,7 @@ set firewall name LAN-to-MGMT rule 11 protocol tcp
 configure
 set firewall name LAN-to-MGMT rule 12 description "Allow Mgmt01 HTTPS to Wazuh Server"
 set firewall name LAN-to-MGMT rule 12 action accept
-set firewall name LAN-to-MGMT rule 12 source 172.16.150.10
+set firewall name LAN-to-MGMT rule 12 source address 172.16.150.10
 set firewall name LAN-to-MGMT rule 12 destination address 172.16.200.10
 set firewall name LAN-to-MGMT rule 12 destination port 443
 set firewall name LAN-to-MGMT rule 12 protocol tcp
