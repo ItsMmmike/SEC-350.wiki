@@ -2,7 +2,7 @@
 
 ## Overview:
 * In this week, we learn how to implement Web Application Firewalls which can be used to help protect services (such as a Web Server) from malicious cyber attacks.
-* Additionally
+* Additionally, we look into our first class research project which involves integrating OSQuery onto Wazuh.
 
 ## Labs:
 * [[5-1: Wazuh WAF]]
