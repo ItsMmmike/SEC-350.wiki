@@ -42,12 +42,18 @@ On Web01, Install the following packages:
 sudo yum install mod_security mod_security_crs php php-common php-opcache php-cli php-gd php-curl php-mysqlnd -y
 
 ```
+### Applying Mod_Security to Apache Server on Web01
+* Need to update section Here VVV
+* add more info to section
+* `sudo systemctl restart httpd` --> Restarts web server with new mod_security config
+* Verify config (add screenshot)
+
 
 ### Downloading php webshell file for Lab Activity
 > Note: I found that you may run into permissions issues with downloading the sample php file using curl, the below command should ensure that curl download the sample php file with the correct permissions to run on system.
 
 ```bash
 # Download php webshell and save to local file
-sudo curl -L https://gist.githubusercontent.com/joswr1ght/22f40787de19d80d110b37fb79ac3985/raw/c871f130a12e97090a08d0ab855c1b7a93ef1150/easy-simple-php-webshell.php | tee ./easy-simple-hph-webshell.php
+sudo curl -L https://gist.githubusercontent.com/joswr1ght/22f40787de19d80d110b37fb79ac3985/raw/c871f130a12e97090a08d0ab855c1b7a93ef1150/easy-simple-php-webshell.php | tee ./easy-simple-php-webshell.php
 
 ```
