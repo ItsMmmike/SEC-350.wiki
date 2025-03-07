@@ -251,7 +251,7 @@ set firewall name MGMT-to-LAN rule 1 action accept
 set firewall name MGMT-to-LAN rule 1 state established enable
 
 # Create Firewall rule to allow MGMT devices to initiate any connection to LAN
-set firewall name MGMT-to-LAN rule 10 description "Allow all MGMT to DMZ traffic"
+set firewall name MGMT-to-LAN rule 10 description "Allow all MGMT to LAN traffic"
 set firewall name MGMT-to-LAN rule 10 action accept
 set firewall name MGMT-to-LAN rule 10 destination address 172.16.150.0/24
 
