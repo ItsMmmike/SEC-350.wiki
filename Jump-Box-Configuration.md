@@ -166,7 +166,7 @@ sudo systemctl start wazuh-agent
 ```
 
 > [!NOTE]
-> In order to install the Wazuh Agent on Jump, you may need to configure a temporary FW01 "DMZ-to-WAN" Firewall rule to allow web traffic from Jump to WAN.
+> In order to install the Wazuh Agent on Jump, can download the install packages onto Mgmt01 > then SCP the installer file onto Jump to avoid having to create unnecessary openings in the DMZ-to-WAN firewall.
 
 Lastly, I was able to verify successful Wazuh Agent Deployment on Jump via the Wazuh Dashboard:
 
