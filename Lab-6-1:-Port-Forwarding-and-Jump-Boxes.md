@@ -49,3 +49,33 @@ As shown below, we have successfully removed the static route to our DMZ Network
 
 ===
 ## Deliverables:
+
+### Deliverable 1:
+
+![image](https://github.com/user-attachments/assets/4f5e8f6c-f4b4-46dd-a086-88e76ab0095f)
+
+Figure 1: Screenshot of the “ip route” command being used on RW01 to show that the DMZ Network static route is no longer present.
+
+### Deliverable 2:
+
+![image](https://github.com/user-attachments/assets/1c90684f-91b9-4aef-bccb-61b4efd51885)
+
+Figure 2: Screenshot of a successful curl from RW01 to my FW01’s eth0 interface IP Address [10.0.17.160].
+
+### Deliverable 3:
+
+![image](https://github.com/user-attachments/assets/84367c99-1b65-498f-9f35-8a3eea5de92f)
+
+Figure 3: Screenshot of me successfully configuring the hostname and IP address for my Jump system. Additionally, Jump is able to curl web01 [172.16.50.3].
+
+### Deliverable 4:
+
+![image](https://github.com/user-attachments/assets/dbc21445-dd60-48b4-953e-c3a5c1cc783c)
+
+Figure 4: Screenshot of a successful passwordless login from RW01 to Jump, which is being port forwarded from FW01 via tcp/22.
+
+### Deliverable 5:
+
+![image](https://github.com/user-attachments/assets/68ee2a85-d91a-4dcd-b1bc-f916b833c1f2)
+
+Figure 5: Screenshot of me using my Wazuh Server Dashboard to verify the successful registration of my jump server’s agent.
