@@ -1,0 +1,26 @@
+# DHCP01 - Configuration
+
+## Working Notes/Documentation:
+
+### Basic System + Network Configuration
+IP: 172.16.150.5/24
+Default_GW: 172.16.150.2
+DNS: 172.16.150.2
+Hostname: dhcp01-michael
+Priv_User: michael
+
+
+### Run dhcp01 config Script via Mgmt01
+> Note: This script will be run via the MGMT01 "assessment_setup.bash" script.
+* Once the script has completed, verify that the dhcpd service is running on dhcp01 and that it has the correct dhcpd conf file settings.
+* Also verify that the Wazuh Agent was added to dashboard and that it is running properly.
+
+
+(Screenshot of systemctl showing dhcpd running)
+
+(Screenshot of dhcp01 successfully added to wazuh)
+
+### Verify DHCP functionality with Wks01
+Once the DHCP server on DHCP01 is configured, verify that Wks01 is able to obtain a DHCP IP via the new DHCP01 server.
+
+(Screenshot)
