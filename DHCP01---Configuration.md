@@ -9,6 +9,15 @@
 * Hostname: dhcp01-michael
 * Priv_User: michael
 
+### Add Named Priv User to system
+
+```bash
+# Create new named user + add to sudo
+adduser michael
+sudo usermod -aG sudo michael
+
+```
+
 ### Netplan Configuration
 ```bash
 network:
