@@ -24,6 +24,10 @@ The completed network diagram should look similar to below:
 * [[Nginx01 - Configuration]]
 * [[DHCP01 - Configuration]]
 
+## ToDo for All Systems:
+* vCenter --> Connect each VM to correct Network
+* Take Pre-Config Snapshot (!No Live Snaps)
+
 ### ToDo for Nginx01 + DHCP01 (Ubuntu Server):
 Add Named Priv User to system
 
