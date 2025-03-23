@@ -3,12 +3,31 @@
 ## Working Notes/Documentation:
 
 ### Basic System + Network Configuration
-IP: 172.16.150.5/24
-Default_GW: 172.16.150.2
-DNS: 172.16.150.2
-Hostname: dhcp01-michael
-Priv_User: michael
+* IP: 172.16.150.5/24
+* Default_GW: 172.16.150.2
+* DNS: 172.16.150.2
+* Hostname: dhcp01-michael
+* Priv_User: michael
 
+### Netplan Configuration
+```bash
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    ens160:
+      dhcp4: false
+      addresses:
+        - 172.16.150.5/24
+      nameservers:
+        addresses: [172.16.150.2]
+      routes:
+        - to: default
+          via: 172.16.150.2
+
+```
+
+Use `sudo netplan apply` to save config
 
 ### Run dhcp01 config Script via Mgmt01
 > Note: This script will be run via the MGMT01 "assessment_setup.bash" script.
