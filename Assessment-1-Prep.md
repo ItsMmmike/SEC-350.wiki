@@ -24,9 +24,41 @@ The completed network diagram should look similar to below:
 * [[Nginx01 - Configuration]]
 * [[DHCP01 - Configuration]]
 
+### ToDo for Nginx01 + DHCP01 (Ubuntu Server):
+Add Named Priv User to system
+
+```bash
+# Create new named user + add to sudo
+adduser michael
+sudo usermod -aG sudo michael
+
+```
+
 ### Removing Agents from Wazuh Server
 > Useful in the event that you need to clear out old or unresponsive Agents from your Wazuh Server.
 
+In order to remove an agent from your Wazuh Server (Wazuh-Manager) complete the following steps:
+* Run `sudo /var/ossec/bin/manage_agents`
+* Select the "R" option to remove an Agent
+* Specify the Agent ID Number (ex. 001)
+* Select "Y" to confirm deletion
+
+![image](https://github.com/user-attachments/assets/c17a1f60-aa9f-4b02-b0c5-2465f96e68bb)
+
+* Verify Agent Removal
+  * Can use the "L" option in the agent mgmt script to list all available agents (Deleted agent should no longer appear)
+
+![image](https://github.com/user-attachments/assets/94930169-e8f1-4217-b2b3-852e11c1230d)
+
+
+Before Agent Removal:
+
+![image](https://github.com/user-attachments/assets/302d2d16-c9ef-4765-ac60-c9c5300f24bf)
+
+
+After Agent Removal:
+
+![image](https://github.com/user-attachments/assets/07bcb4ff-3cf2-4577-9a25-70c8cf707d11)
 
 
 ===
