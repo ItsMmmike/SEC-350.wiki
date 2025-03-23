@@ -35,11 +35,11 @@ Use `sudo netplan apply` to save config
 * Also verify that the Wazuh Agent was added to dashboard and that it is running properly.
 
 
-(Screenshot of systemctl showing dhcpd running)
+![image](https://github.com/user-attachments/assets/595b5a77-3cf5-4a30-b76e-a38440de727d)
 
 (Screenshot of dhcp01 successfully added to wazuh)
 
 ### Verify DHCP functionality with Wks01
 Once the DHCP server on DHCP01 is configured, verify that Wks01 is able to obtain a DHCP IP via the new DHCP01 server.
 
-(Screenshot)
+![image](https://github.com/user-attachments/assets/53e4d0dc-199c-4fed-b755-29210c65c5d3)
