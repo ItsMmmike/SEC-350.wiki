@@ -38,6 +38,15 @@ sudo usermod -aG sudo michael
 
 ```
 
+### Mgmt01 SSH Troubleshooting (Removing old host info)
+In the event that you attempt to ssh into a host whose info has ssh fingerprint has changed, you can use the following command below to reset the values for that host and re-enable ssh.
+
+```bash
+# Clears SSH Host Fingerprint for specified hosts -- Recommended to do this before assessment for Nginx01 + Dhcp01
+ssh-keygen -f "/home/michael/.ssh/known_hosts" -R "<IP_of_remote-host_here>"
+
+```
+
 ### Removing Agents from Wazuh Server
 > Useful in the event that you need to clear out old or unresponsive Agents from your Wazuh Server.
 
@@ -63,7 +72,6 @@ Before Agent Removal:
 After Agent Removal:
 
 ![image](https://github.com/user-attachments/assets/07bcb4ff-3cf2-4577-9a25-70c8cf707d11)
-
 
 ===
 ## Deliverables:
