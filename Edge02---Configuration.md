@@ -59,7 +59,7 @@ bash /home/vyos/edge02_firewall.sh
 
 ```
 
-From here, double-check to see if the necessary firewall rules are working as intended.
-
 > [!NOTE]
-> (Again) Make sure that you are running the script in `$ - Standard Mode` as using the script in `# - Config mode` can cause the script to break!
+> (Again) Make sure that you are running the script in `$ - Standard Mode`, using the script in `# - Config mode` will cause things to break...
+
+From here, double-check to see if the necessary firewall rules are working as intended.
