@@ -48,7 +48,8 @@ ssh-keygen -f "/home/michael/.ssh/known_hosts" -R "<IP_of_remote-host_here>"
 ```
 
 ### Removing Agents from Wazuh Server
-> Useful in the event that you need to clear out old or unresponsive Agents from your Wazuh Server. Useful REF Resource --> [Here](https://documentation.wazuh.com/4.7/user-manual/agent/agent-management/remove-agents/remove.html)
+> Useful in the event that you need to clear out old or unresponsive Agents from your Wazuh Server. 
+> Useful REF Resource --> [Here](https://documentation.wazuh.com/4.7/user-manual/agent/agent-management/remove-agents/remove.html)
 
 In order to remove an agent from your Wazuh Server (Wazuh-Manager) complete the following steps:
 * Run `sudo /var/ossec/bin/manage_agents`
