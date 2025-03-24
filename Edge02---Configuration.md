@@ -63,3 +63,6 @@ bash /home/vyos/edge02_firewall.sh
 > (Again) Make sure that you are running the script in `$ - Standard Mode`, using the script in `# - Config mode` will cause things to break...
 
 From here, double-check to see if the necessary firewall rules are working as intended.
+
+### References/Resources:
+* https://docs.vyos.io/en/equuleus/automation/command-scripting.html#executing-configuration-scripts
