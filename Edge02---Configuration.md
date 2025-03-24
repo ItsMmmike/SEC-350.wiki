@@ -64,5 +64,14 @@ bash /home/vyos/edge02_firewall.sh
 
 From here, double-check to see if the necessary firewall rules are working as intended.
 
+### Retrieving Edge02 Configuration Commands
+In order to retrieve the commands used to configure Edge02, use the following command below:
+
+```bash
+show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
+
+```
+
+
 ### References/Resources:
 * https://docs.vyos.io/en/equuleus/automation/command-scripting.html#executing-configuration-scripts
