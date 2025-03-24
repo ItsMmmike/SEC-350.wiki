@@ -46,7 +46,7 @@ ssh-keygen -t ed25519 -C "email_address@email.com" # Make sure to name new SSH k
 ## View Traveler's SSH Pub Key + Copy Pub Key String
 cat C:\Users\michael\.ssh\jump-michael.pub
 
-## SSH into Jump + run the following command
+## SSH into Jump + copy public key into michael-jump's authorized_key file
 ssh michael@10.0.17.160
 
 sudo echo "Pub_key-goes-here" >> /home/michael-jump/.ssh/authorized_keys
