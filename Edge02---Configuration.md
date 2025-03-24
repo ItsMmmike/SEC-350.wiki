@@ -12,7 +12,7 @@ In this reference guide/note, I cover the setup process for my Vyos Edge02 syste
 # Basic Vyos Network Config
 config
 set interfaces ethernet eth0 address 10.0.17.160/24 # Set up IP
-set protocols static route 0.0.0.0/0 10.0.17.2 # Default Gateway
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2 # Default Gateway
 set system name-server 10.0.17.2 # Configure upstream DNS
 
 # Save Configuration
