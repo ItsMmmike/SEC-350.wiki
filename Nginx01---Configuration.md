@@ -27,7 +27,7 @@ network:
     ens160:
       dhcp4: false
       addresses:
-        - 172.16.50.2/29
+        - 172.16.50.3/29
       nameservers:
         addresses: [172.16.50.2]
       routes:
