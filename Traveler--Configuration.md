@@ -39,7 +39,7 @@ Add-WindowsCapability -Online -Name OpenSSH.Client~~~~0.0.1.0
 # Generate SSH keypair
 ssh-keygen -t ed25519 -C "email_address@email.com" # Make sure to name new SSH key along the lines of `jump-michael' + Password protected
 
-## Save to: C:\Users\michael\.ssh\jump-michael
+## Save to: C:\Users\michael\.ssh\jump-michael --> Note: .ssh directory needs to be created first (can just specify key name, then move if that is the case)
 
 # Copy Key pair to target system
 
@@ -63,6 +63,7 @@ To Login to Jump from Traveler, use the following PowerShell commands below:
 ssh -i <Private_Key-location-here> michael-jump@10.0.17.160
 
 ```
+Screenshot of a successful Key-Based SSH login from Traveler to Jump
 
-(Screenshot of successful Keyless SSH Authentication to Jump Here)
+![image](https://github.com/user-attachments/assets/8f6e2349-078d-4ac0-8575-bf0e6ac0b02b)
 
