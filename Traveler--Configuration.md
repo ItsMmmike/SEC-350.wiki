@@ -39,12 +39,30 @@ Add-WindowsCapability -Online -Name OpenSSH.Client~~~~0.0.1.0
 # Generate SSH keypair
 ssh-keygen -t ed25519 -C "email_address@email.com" # Make sure to name new SSH key along the lines of `jump-michael' + Password protected
 
+## Save to: C:\Users\michael\.ssh\jump-michael
+
 # Copy Key pair to target system
-ssh michael@jump-michael "cat >> /home/michael-jump/.ssh/authorized_keys" < C:\Users\michael\.ssh\jump-michael.pub ## Need to test this!!
+
+## View Traveler's SSH Pub Key + Copy Pub Key String
+cat C:\Users\michael\.ssh\jump-michael.pub
+
+## SSH into Jump + run the following command
+ssh michael@10.0.17.160
+
+sudo echo "Pub_key-goes-here" >> /home/michael-jump/.ssh/authorized_keys
 
 ```
 
+### Testing Key-Based SSH Authentication from Traveler to Jump
 Lastly, test + verify that we can now login to Jump via Keyless SSH Authentication.
+
+To Login to Jump from Traveler, use the following PowerShell commands below:
+
+```powershell
+# Specify SSH Key + SSH to Jump 
+ssh -i <Private_Key-location-here> michael-jump@10.0.17.160
+
+```
 
 (Screenshot of successful Keyless SSH Authentication to Jump Here)
 
