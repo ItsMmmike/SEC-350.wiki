@@ -52,3 +52,6 @@ Use `sudo netplan apply` to save config
 Once the DHCP server on DHCP01 is configured, verify that Wks01 is able to obtain a DHCP IP via the new DHCP01 server.
 
 ![image](https://github.com/user-attachments/assets/53e4d0dc-199c-4fed-b755-29210c65c5d3)
+
+### Useful Resource:
+* https://medium.com/@sydasif78/setting-up-a-dhcp-server-on-ubuntu-a-guide-for-network-engineer-d620c5d7afb2
