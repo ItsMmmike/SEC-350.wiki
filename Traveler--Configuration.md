@@ -56,14 +56,22 @@ sudo echo "Pub_key-goes-here" >> /home/michael-jump/.ssh/authorized_keys
 ### Testing Key-Based SSH Authentication from Traveler to Jump
 Lastly, test + verify that we can now login to Jump via Keyless SSH Authentication.
 
-To Login to Jump from Traveler, use the following PowerShell commands below:
+To Login to Jump from Traveler, use the following Admin PowerShell commands below:
 
 ```powershell
-# Specify SSH Key + SSH to Jump 
-ssh -i <Private_Key-location-here> michael-jump@10.0.17.160
+
+# Enable SSH Agent 
+Set-Service ssh-agent -StartupType Automatic
+Start-Service ssh-agent
+
+# Add SSH Key to Agent
+ssh-add C:\Users\michael\.ssh\jump-michael
+
+# SSH to Jump 
+ssh michael-jump@10.0.17.160
 
 ```
 Screenshot of a successful Key-Based SSH login from Traveler to Jump
 
-![image](https://github.com/user-attachments/assets/8f6e2349-078d-4ac0-8575-bf0e6ac0b02b)
+![image](https://github.com/user-attachments/assets/6b10b5a2-78af-4aeb-b0de-462b27695740)
 
