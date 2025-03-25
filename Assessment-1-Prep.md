@@ -76,3 +76,25 @@ After Agent Removal:
 
 ===
 ## Deliverables:
+
+### Deliverable 1:
+![image](https://github.com/user-attachments/assets/07c8645f-f65a-454e-861f-de20b43e66d0)
+
+Figure 1: Screenshot of me successfully uploading my FW01 Vyos configuration commands onto GitHub | Link --> [Here](https://github.com/ItsMmmike/SEC-350/blob/main/Week7/edge02/FW01_Config.txt).
+
+### Deliverable 2:
+![image](https://github.com/user-attachments/assets/057c707f-ef57-4585-9034-7df683b4d563)
+
+Figure 2: Screenshot of me using a web browser on Mgmt01 to successfully navigate to my custom Nginx01 web server (172.16.50.3).
+
+### Deliverable 2.5: - DHCP Practice
+![image](https://github.com/user-attachments/assets/ed6de1ab-d223-43b5-b1dc-c4a93bb16001)
+
+![image](https://github.com/user-attachments/assets/1a630f6d-672e-4540-b314-b08c424992d6)
+
+Figure 3.1 + 3.2: Screenshots of my DHCP server successfully setup on DHCP01 (172.16.150.5) as well as WKS01 successfully receiving its IP via DHCP01.
+
+### Deliverable 3:
+![image](https://github.com/user-attachments/assets/17d89d37-145a-4c4b-a820-016d4a667c32)
+
+Figure 4: Screenshot of my Win10 Traveler successfully using a passwordless Key-Based SSH to log into my “michael-jump” user on Jump.
