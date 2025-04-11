@@ -22,6 +22,8 @@ ssh -N -L 13389:<Windows-Server-IP>:3389 <jump-user@<edge02-IP> -N -p 22
 
 ```
 
+> [!NOTE]
+> Make sure to enable RDP on your Windows Mgmt02 Server before testing command, else you will not be able to connect to this host via RDP
 
 ### Firewall Rules (Edge02)
 
