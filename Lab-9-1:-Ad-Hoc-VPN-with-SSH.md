@@ -60,3 +60,12 @@ set firewall name LAN-to-MGMT rule 13 source address '172.16.50.4'
 # Save config
 commit save
 ```
+
+### Command used to test tcp RDP Network connection from Jump to Mgmt02
+
+```bash
+# Command used to test tcp connection
+(echo > /dev/tcp/<target-host-ip>/<target-port>) >/dev/null 2>&1 && echo "up" || echo "down"
+```
+
+If the tcp connection is successful, you will see "up" --> Else if the progress hangs or your see "down" > The TCP port is not open or available on the target host system
