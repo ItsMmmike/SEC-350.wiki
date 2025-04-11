@@ -25,6 +25,13 @@ ssh -N -L 13389:<Windows-Server-IP>:3389 <jump-user@<edge02-IP> -N -p 22
 > [!NOTE]
 > Make sure to enable RDP on your Windows Mgmt02 Server before testing command, else you will not be able to connect to this host via RDP
 
+* Once you run the command, you can then open the RDP client on Traveler and connect to Mgmt02 using the following IP and port:
+
+![{7C808339-60D7-477B-A6DA-C55160075E67}](https://github.com/user-attachments/assets/14234979-ccbe-4789-ba82-3b7b7a5a5b23)
+
+![{79019D91-D7E7-4171-AA9E-FDBA987E9513}](https://github.com/user-attachments/assets/e478eb04-1a46-43d2-b854-bf471e2f677f)
+
+
 ### Firewall Rules (Edge02)
 
 ```bash
