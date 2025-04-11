@@ -8,4 +8,4 @@
 * [[Lab 9-1: Ad Hoc VPN with SSH]]
 
 ## Projects:
-* 
+* [[Project 2: Remote Access Applied Research]]
