@@ -11,5 +11,7 @@ In this course we learn how to examine network-based threats whether originating
 * [[Week 5]]
 * [[Week 6]]
 * [[Week 7]]
+* [[Week 8/9]]
+* [[Week 10]]
 ***
 * [[Templates]]
