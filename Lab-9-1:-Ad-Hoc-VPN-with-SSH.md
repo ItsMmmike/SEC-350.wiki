@@ -18,7 +18,7 @@ Command essentially uses the SSH command to connect to the Jump System, which ca
 
 ```powershell
 # SSH from Traveler to Jump, then RDP into Mgmt02
-ssh -N -L 13389:<Windows-Server-IP>:3389 <jump-user@<edge02-IP> -N -p 22
+ssh -N -L 13389:<Windows-Server-IP>:3389 <jump-user@<edge02-IP> -p 22
 
 ```
 
