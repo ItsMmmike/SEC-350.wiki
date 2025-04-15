@@ -16,8 +16,48 @@ The completed configuration should look similar to below:
 ===
 ## Working Notes/Documentation:
 
-### Note-Title-Goes-Here
-(info here)
+### Add Firewall Rules to Allow and Port Forward Wireguard (Edge02)
+> Firewall Rules needed in order to ensure Wireguard VPN network traffic can be reached outside of the network by Traveler Client
+
+```bash
+
+# Enter Config Mode
+configure
+
+# Allow Wireguard traffic from WAN to JUMP
+set firewall name WAN-to-DMZ rule 20 action accept
+set firewall name WAN-to-DMZ rule 20 description 'Allow Wireguard from WAN to JUMP'
+set firewall name WAN-to-DMZ rule 20 destination address 172.16.50.4
+set firewall name WAN-to-DMZ rule 20 destination port 51820
+set firewall name WAN-to-DMZ rule 20 protocol udp
+
+# Add NAT Forward Rule for Wireguard
+set nat destination rule 20 description 'WG->JUMP'
+set nat destination rule 20 destination port 51820
+set nat destination rule 20 inbound-interface eth0
+set nat destination rule 20 protocol udp
+set nat destination rule 20 translation address 172.16.50.4
+set nat destination rule 20 translation port 51820
+
+# Save Configuration
+commit
+save
+```
+
+### Update Jump Host Firewall Rules to allow Wireguard Traffic
+
+```bash
+# Commands used to allow WG traffic through Firewalld
+sudo firewall-cmd --add-port=51820/udp --permanent
+sudo firewall-cmd --reload
+
+# Verify results
+sudo firewall-cmd --list-all
+```
+
+Results should look similar to below:
+
+![image](https://github.com/user-attachments/assets/2e35dc79-7bea-42a8-a5c5-563a1d96608e)
 
 
 ***
