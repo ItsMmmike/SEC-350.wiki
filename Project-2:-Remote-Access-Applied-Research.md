@@ -97,5 +97,8 @@ commit
 save
 ```
 
+## Useful Resources:
+* https://unix.stackexchange.com/questions/270008/retrieve-name-of-the-active-network-interface-only
+
 ===
 ## Deliverables:
