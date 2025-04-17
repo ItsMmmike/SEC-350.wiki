@@ -11,7 +11,9 @@ In this research project, we work together in groups in order to test and implem
 
 ## Objective:
 The completed configuration should look similar to below:
-(Screenshot-of-updated-network-diagram)
+
+![image](https://github.com/user-attachments/assets/c64cf5af-e695-4f8c-a1d2-e47cf3d1a55b)
+
 
 ===
 ## Working Notes/Documentation:
@@ -49,6 +51,7 @@ save
 ```bash
 # Commands used to allow WG traffic through Firewalld
 sudo firewall-cmd --add-port=51820/udp --permanent
+sudo firewall-cmd --permanent --zone=public --add-masquerade
 sudo firewall-cmd --reload
 
 # Verify results
