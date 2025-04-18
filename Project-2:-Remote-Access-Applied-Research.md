@@ -46,7 +46,8 @@ commit
 save
 ```
 
-### Update Jump Host Firewall Rules to allow Wireguard Traffic
+### Jump Host Firewall Rules to allow Wireguard Traffic
+> Note: This is already configured through running the install script
 
 ```bash
 # Commands used to allow WG traffic through Firewalld
@@ -60,8 +61,48 @@ sudo firewall-cmd --list-all
 
 Results should look similar to below:
 
-![image](https://github.com/user-attachments/assets/2e35dc79-7bea-42a8-a5c5-563a1d96608e)
+![image](https://github.com/user-attachments/assets/c65ac213-6791-4337-a329-4acb0e819841)
 
+### Install Wireguard via Custom Install Script
+* For this project, I created a script in order to install Wireguard onto my Jump system.
+
+* The install script can be found --> [Here](https://github.com/ItsMmmike/SEC-350/blob/main/Week9/wireguard_install.bash)
+
+Install Instructions for Log01/Jump (CentOS 7) works as follows:
+
+```bash
+# Download install script
+sudo wget https://raw.githubusercontent.com/ItsMmmike/SEC-350/refs/heads/main/Week9/wireguard_install.bash
+
+# Run install script
+sudo bash wireguard_install.bash
+```
+
+Once the script completes, verify functionality by using the "`sudo wg`" command - which can be used to indicate whether our Wireguard server is up. The results should look similar to below:
+
+![image](https://github.com/user-attachments/assets/09e80b04-5b57-4353-83b3-6ff957e07e87)
+
+
+### Connecting a Client to the Wireguard VPN Server
+In order to connect Traveler to our Wireguard VPN server on Jump, we must first download the Wireguard Client. 
+* Downloads for the Wireguard clients can be found on this site: https://www.wireguard.com/install/
+
+Screenshot of the Windows Wireguard GUI Client installed on the Traveler system.
+
+Once we have installed the Wireguard client onto our Traveler system, we then need to transfer the "`client01.conf`" file from our Wireguard Server into our client on Traveler:
+* This can be done by first using SSH to connect from Traveler to Jump
+* Running the "`cat`" command to display the contents of the "client01.conf" file
+* Then copy + pasting the contents of the "client02.conf" file into a "new tunnel" config file on Traveler's Wireguard Client
+
+![image](https://github.com/user-attachments/assets/b24ddd6b-a770-49c5-9d24-53f6f32526bb)
+
+^^ Screenshot of me copying the client config into the Traveler's Wireguard GUI
+
+* From here, you should now be able to activate the connection using the Wireguard GUI Client Panel and verify connectivity to Jump via ping
+
+![image](https://github.com/user-attachments/assets/2eb2fecc-f561-4665-bfcf-ef46f247a42e)
+
+^^ Screenshot of a successful Wireguard connection and pings from Traveler to Jump
 
 ***
 ## Troubleshooting:
@@ -105,3 +146,8 @@ save
 
 ===
 ## Deliverables:
+
+### Deliverable 1:
+![image](https://github.com/user-attachments/assets/ea6c4861-5e1a-4fc5-8b76-f6cfb5cb1537)
+
+^^ Screenshot of me successfully accessing Mgmt02 through Traveler via a Wireguard VPN tunnel.
