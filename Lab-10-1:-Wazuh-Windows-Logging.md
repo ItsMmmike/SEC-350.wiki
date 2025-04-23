@@ -37,6 +37,9 @@ save
 
 ```
 
+Useful Resource Article:
+* [Link Here](https://www.reddit.com/r/sysadmin/comments/vlwjtn/which_ports_are_required_for_a_ad_over_a_vlans/)
+
 ### Configuring DNS Reverse Lookup Scopes for multiple Subnets + WKS01 AD Domain Join
 > Note: Pre-Req for this task is to first configure the Firewall Rules for FW-Mgmt mentioned above - otherwise you will not be able to join WKS01 to the domain.
 
