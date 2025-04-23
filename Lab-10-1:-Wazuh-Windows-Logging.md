@@ -35,7 +35,6 @@ set firewall name LAN-to-MGMT rule 15 description 'Allow AD comms to MGMT NET UD
 set firewall name LAN-to-MGMT rule 15 destination port '53,88,123,137-138,389,445,464,49152-65535'
 set firewall name LAN-to-MGMT rule 15 protocol 'udp'
 
-
 # Save configuration
 commit
 save
