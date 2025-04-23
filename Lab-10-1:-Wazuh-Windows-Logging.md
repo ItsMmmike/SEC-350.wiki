@@ -37,7 +37,7 @@ save
 
 ```
 
-Useful Resource Article:
+Useful Resource:
 * [Link Here](https://www.reddit.com/r/sysadmin/comments/vlwjtn/which_ports_are_required_for_a_ad_over_a_vlans/)
 
 ### Configuring DNS Reverse Lookup Scopes for multiple Subnets + WKS01 AD Domain Join
