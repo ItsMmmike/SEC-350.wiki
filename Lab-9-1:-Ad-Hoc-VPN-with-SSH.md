@@ -1,14 +1,16 @@
 # Ad Hoc VPN with SSH
 
 ## Purpose:
-(info here)
+* In this lab, we learn how to create an Ad Hoc VPN using SSH and Port Forwarding in order to allow secure remote access into our student enterprise networks.
 
 ## Materials:
-(materials-here)
-
-## Objective:
-(brief lab details here)
-(Screenshot)
+* Traveler (Win10)
+  * Remote Desktop Protocol
+  * SSH
+* Jump (CentOS 7)
+* Mgmt02 (WinSrv19)
+* Edge02 (Vyos)
+* FW-Mgmt (Vyos)
 
 ===
 ## Working Notes/Documentation:
