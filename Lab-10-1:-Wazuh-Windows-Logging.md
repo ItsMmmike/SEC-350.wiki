@@ -66,26 +66,37 @@ Once WKS01 is domain joined, you should now be able to log into a Domain Account
 ## Deliverables:
 
 ### Deliverable 1:
+![image](https://github.com/user-attachments/assets/99adb393-737a-41ba-b6c1-453975e2fb10)
 
 ^^ Screenshot of Active Directory Domain Services successfully installed on Mgmt02 as well as me successfully joining WKS01 to my "michael.local" AD domain as my named "michael" AD Domain User.
 
 ### Deliverable 2:
-
+![image](https://github.com/user-attachments/assets/93b7981a-1e09-43a4-85ec-c498ee73ca7b)
 
 ^^ Screenshot of me successfully installing Wazuh Agents to both WKS01 and Mgmt02 and viewing their registration in the Wazuh Dashboard.
 
 ### Deliverable 3:
+![image](https://github.com/user-attachments/assets/14a035b7-0d55-4ebe-981b-68a84193e0fa)
 
-^^ Screenshot of me viewing a successful WKS01 login event for my "michael@michael.local" user on the Wazuh Dashboard.
+^^ Screenshot of me viewing a successful WKS01 login event for my "michael[at]michael.local" user on the Wazuh Dashboard.
 
 ### Deliverable 4:
+![image](https://github.com/user-attachments/assets/2419c154-0ae4-40ac-a55c-62a2efd04512)
 
-^^ Screenshot of me viewing an unsuccessful WKS01 login event for "eviluser@michael.local" on the Wazuh Dashboard.
+![image](https://github.com/user-attachments/assets/8ca3ecd6-4825-45a8-978e-a0a821da640d)
+
+^^ Screenshots of me viewing an unsuccessful WKS01 login event for "eviluser[at]michael.local" on the Wazuh Dashboard.
 
 ### Deliverable 5:
+![image](https://github.com/user-attachments/assets/d3817911-8338-47a3-9c18-eee36af8cf59)
 
-^^ Screenshot of me viewing a successful Mgmt02 RDP login event for my "michael@michael.local" user on the Wazuh Dashboard.
+![image](https://github.com/user-attachments/assets/c0992ad1-fbf9-4b19-a6ed-94c15199e7c4)
+
+^^ Screenshots of me viewing a successful Mgmt02 RDP login event for my "michael[at]michael.local" user on the Wazuh Dashboard.
 
 ### Deliverable 6:
+![image](https://github.com/user-attachments/assets/3c79c81a-10f4-4c64-ba74-fb2c673b7a0d)
 
-^^ Screenshot of me viewing an unsuccessful Mgmt02 RDP login event for my "michael@michael.local" user on the Wazuh Dashboard due to incorrect credentials.
+![image](https://github.com/user-attachments/assets/ca1547f7-651d-4e69-a0df-3a293aa21b20)
+
+^^ Screenshots of me viewing an unsuccessful Mgmt02 RDP login event for my "michael[at]michael.local" user on the Wazuh Dashboard due to incorrect credentials.
