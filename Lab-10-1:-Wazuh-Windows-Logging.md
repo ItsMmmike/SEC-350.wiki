@@ -51,7 +51,7 @@ Your new Reverse Lookup Zone Scopes should look similar to below:
 
 ![image](https://github.com/user-attachments/assets/b0fa98df-38be-49ec-8663-b14e5fe6f859)
 
-==
+==\
 Now that our DNS server is setup on Mgmt02, we can now proceed with joining WKS01 to the domain.
 
 >[!NOTE]
